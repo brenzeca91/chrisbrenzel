@@ -161,6 +161,18 @@ export default function SiteFooter({ mode }: { mode: FooterMode }) {
             >
               Privacy Policy
             </Link>
+            <a
+              href="https://chiralcomputing.com"
+              target="_blank"
+              rel="noopener"
+              className={`font-sans text-xs transition-colors ${
+                isConsulting
+                  ? 'text-[#4a6380] hover:text-[#8fa3bb]'
+                  : 'text-white/25 hover:text-white/50'
+              }`}
+            >
+              Chiral Computing
+            </a>
           </div>
         </div>
       </div>
